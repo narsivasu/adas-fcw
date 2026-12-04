@@ -1,0 +1,22 @@
+requirement_id: ADAS-LKA-001
+title: Lane Keeping Assist shall provide corrective steering
+description: >
+  When the vehicle approaches an unintended lane departure and lane markings
+  are clearly visible, the Lane Keeping Assist feature shall provide
+  corrective steering support.
+feature: Lane Keeping Assist
+domain: ADAS
+priority: high
+safety_relevant: true
+owner: adas-lka-team
+status: draft
+verification_method:
+  - simulation
+  - vehicle_test
+linked_tests:
+  - tests/lka/test_lane_departure_warning.yaml
+  - tests/lka/test_corrective_steering.yaml
+acceptance_criteria:
+  - The system detects unintended lane departure.
+  - The system provides corrective steering support.
+  - The system does not activate when lane markings are not detected.
