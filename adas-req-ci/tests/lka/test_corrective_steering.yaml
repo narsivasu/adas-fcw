@@ -1,0 +1,14 @@
+test_id: TEST-LKA-002
+title: Verify corrective steering support
+requirement_under_test: ADAS-LKA-001
+verified_requirements:
+  - ADAS-LKA-001
+test_type: simulation
+preconditions:
+  - Vehicle is traveling above 60 km/h.
+  - Lane markings are clearly visible.
+steps:
+  - Simulate unintended lane departure.
+  - Observe corrective steering command.
+expected_result: Corrective steering support is provided.
+pass_criteria: Steering correction occurs within the defined time limit.
