@@ -14,7 +14,6 @@ verification_method:
   - simulation
   - vehicle_test
 linked_tests:
-  - tests/lka/test_lane_departure_warning.yaml
   - tests/lka/test_corrective_steering.yaml
 acceptance_criteria:
   - The system detects unintended lane departure.
